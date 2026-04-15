@@ -1,0 +1,45 @@
+﻿<localControls:MetroDialog x:Class="Refvalue.MeetSentinel.Views.ProcessDialog"
+                           xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                           xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                           xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                           xmlns:prism="http://prismlibrary.com/"
+                           xmlns:local="clr-namespace:Refvalue.MeetSentinel.Views"
+                           xmlns:controls="http://metro.mahapps.com/winfx/xaml/controls"
+                           xmlns:localControls="clr-namespace:Refvalue.MeetSentinel.Controls"
+                           mc:Ignorable="d"
+                           Width="320"
+                           Height="80"
+                           MinWidth="320"
+                           MinHeight="80"
+                           MaxWidth="1024"
+                           WindowStyle="None"
+                           ResizeMode="NoResize"
+                           ShowInTaskbar="False"
+                           ShowTitleBar="False"
+                           SizeToContent="WidthAndHeight"
+                           ShowCloseButton="False"
+                           ShowMaxRestoreButton="False"
+                           WindowStartupLocation="CenterOwner"
+                           Topmost="True"
+                           DialogSuccess="{Binding DialogSuccess}">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <controls:ProgressRing Grid.Column="0"
+                               Margin="10"
+                               Width="32"
+                               Height="32"/>
+
+        <TextBlock Grid.Column="1"
+                   Margin="10,10,42,10"
+                   Text="{Binding Text}"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"
+                   TextTrimming="CharacterEllipsis"
+                   TextWrapping="NoWrap"/>
+    </Grid>
+</localControls:MetroDialog>

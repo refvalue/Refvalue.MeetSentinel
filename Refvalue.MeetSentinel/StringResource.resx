@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ArgumentExceptionInvalidUriOrStreamSource" xml:space="preserve">
+    <value>The image source must be a URI or a stream.</value>
+  </data>
+  <data name="CommandArgumentOpenProjectFile" xml:space="preserve">
+    <value>--open-project-file</value>
+  </data>
+  <data name="ConfirmingWhetherToClearList" xml:space="preserve">
+    <value>即将清空所有打开的图像，确定继续吗？</value>
+  </data>
+  <data name="CsvFileFilter" xml:space="preserve">
+    <value>逗号分隔符文本文件(*.csv)|*.csv</value>
+  </data>
+  <data name="DialogTitleAddDirectory" xml:space="preserve">
+    <value>添加文件夹</value>
+  </data>
+  <data name="DialogTitleAddFiles" xml:space="preserve">
+    <value>添加文件</value>
+  </data>
+  <data name="DialogTitleOpenProject" xml:space="preserve">
+    <value>打开工程</value>
+  </data>
+  <data name="DialogTitleSaveProject" xml:space="preserve">
+    <value>保存工程</value>
+  </data>
+  <data name="ErrorWhenExportingData" xml:space="preserve">
+    <value>导出数据时发生错误：
+
+</value>
+  </data>
+  <data name="ErrorWhenSavingProject" xml:space="preserve">
+    <value>保存工程时发生错误：
+
+</value>
+  </data>
+  <data name="ErrorWhenSynchonizingWithRemoteDefinitionFile" xml:space="preserve">
+    <value>云端同步发生错误：</value>
+  </data>
+  <data name="ExportCompleted" xml:space="preserve">
+    <value>导出完成，点击确定查看导出文件。</value>
+  </data>
+  <data name="ExportFileDialogTitle" xml:space="preserve">
+    <value>导出文件</value>
+  </data>
+  <data name="FileAssociationCommand" xml:space="preserve">
+    <value>"{0}" --open-project-file "%1"</value>
+  </data>
+  <data name="FileAssociationExtension" xml:space="preserve">
+    <value>.glsxmarker</value>
+  </data>
+  <data name="FileAssociationProgId" xml:space="preserve">
+    <value>RefvalueQuickMarker.ProjectFile</value>
+  </data>
+  <data name="FileNotFoundExceptionImageFileDoesNotExist" xml:space="preserve">
+    <value>The image file does not exist.</value>
+  </data>
+  <data name="ImageFileFilter" xml:space="preserve">
+    <value>图像文件(*.bmp;*.jpg;*.jpeg;*.jfif;*.png)|*.bmp;*.jpg;*.jpeg;*.jfif;*.png</value>
+  </data>
+  <data name="ImageFileSearchPatterns" xml:space="preserve">
+    <value>*.bmp;*.jpg;*.jpeg;*.jfif;*.png</value>
+  </data>
+  <data name="ImageFileSearchPatternSeparator" xml:space="preserve">
+    <value>;</value>
+  </data>
+  <data name="InvalidDataExceptionInvalidProjectData" xml:space="preserve">
+    <value>The project data is invalid.</value>
+  </data>
+  <data name="InvalidDataExceptionOneOrMoreImageFilesAreInvalid" xml:space="preserve">
+    <value>One or more image files are invalid.</value>
+  </data>
+  <data name="InvalidOperationExceptionFrameworkElementDoesNotContainTransformGroup" xml:space="preserve">
+    <value>The element does not contain a TransformGroup.</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>JSON 文件(*.json)|*.json</value>
+  </data>
+  <data name="MessageDialogTitleError" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="MessageDialogTitleInformation" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="NoDataExported" xml:space="preserve">
+    <value>打开的图像中未标注有效关键点，因此无任何数据导出。</value>
+  </data>
+  <data name="NoImageFileFound" xml:space="preserve">
+    <value>未找到任何有效图像文件。</value>
+  </data>
+  <data name="OneOrMoreImageFilesAreInvalid" xml:space="preserve">
+    <value>一个或多个图像文件打开失败，请检查格式是否正确。</value>
+  </data>
+  <data name="ProcessTextFetchingImageFiles" xml:space="preserve">
+    <value>正在获取图像文件...</value>
+  </data>
+  <data name="ProcessTextGeneratingData" xml:space="preserve">
+    <value>正在生成导出数据...</value>
+  </data>
+  <data name="ProcessTextLoadingImageFiles" xml:space="preserve">
+    <value>正在添加图像文件，请稍候...（已处理 {0}，总共 {1}）</value>
+  </data>
+  <data name="ProcessTextProcessing" xml:space="preserve">
+    <value>正在处理，请稍候...</value>
+  </data>
+  <data name="ProcessTextSynchoinzingWithRemoteDefinitionFile" xml:space="preserve">
+    <value>正在同步云端属性定义...</value>
+  </data>
+  <data name="ProjectFileAssociationRegistrationFailure" xml:space="preserve">
+    <value>文件关联注册失败。</value>
+  </data>
+  <data name="ProjectFileAssociationRegistrationSuccess" xml:space="preserve">
+    <value>文件关联注册成功。</value>
+  </data>
+  <data name="ProjectFileAssociationUnregistrationFailure" xml:space="preserve">
+    <value>文件关联删除失败。</value>
+  </data>
+  <data name="ProjectFileAssociationUnregistrationSuccess" xml:space="preserve">
+    <value>文件关联删除成功。</value>
+  </data>
+  <data name="ProjectFileFilter" xml:space="preserve">
+    <value>工程文件(*.glsxmarker)|*.glsxmarker</value>
+  </data>
+  <data name="RemoteObjectAttributeDefinitionSynchornizationSuccess" xml:space="preserve">
+    <value>云端属性定义同步成功。</value>
+  </data>
+  <data name="SavingProjectFileSuccess" xml:space="preserve">
+    <value>保存工程成功。</value>
+  </data>
+  <data name="StatusBarMainTextPrefix" xml:space="preserve">
+    <value>当前工具：</value>
+  </data>
+</root>
